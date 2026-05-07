@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saint George Bistro — Hastings-on-Hudson, NY</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Saint George</a>
+    <ul class="nav-links">
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-reserve" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Reserve a Table
+    </button>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Oui, Mon Ami</div>
+      <h1 class="hero-title">Saint <em>George</em><br>Bistro</h1>
+      <p class="hero-subtitle">A New-French Bistro · Hastings-on-Hudson, New York</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn-primary">Explore the Menu</a>
+        <a href="#contact" class="btn-outline">Make a Reservation</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== INFO BAR ========== -->
+  <div class="intro-bar">
+    <div class="intro-item">
+      <div class="label">Cuisine</div>
+      <div class="value">Contemporary French</div>
+    </div>
+    <div class="intro-sep">·</div>
+    <div class="intro-item">
+      <div class="label">Dinner</div>
+      <div class="value">Nightly from 5:00 PM</div>
+    </div>
+    <div class="intro-sep">·</div>
+    <div class="intro-item">
+      <div class="label">Lunch</div>
+      <div class="value">Mon – Fri, 11:30 AM</div>
+    </div>
+    <div class="intro-sep">·</div>
+    <div class="intro-item">
+      <div class="label">Phone</div>
+      <div class="value">(914) 478-1671</div>
+    </div>
+    <div class="intro-sep">·</div>
+    <div class="intro-item">
+      <div class="label">Location</div>
+      <div class="value">155 Southside Ave, NY</div>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="fade-up">
+    <div class="about-visual">
+<div class="about-img-main">
+    <img src="images/hero.png" alt="Restaurant Interior" class="hero-img">
+</div>
+      <div class="about-badge">
+        <div class="since">Since</div>
+        <div class="year">2016</div>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">A Celebration of<br><em>French Tradition</em></h2>
+      <div class="gold-line"></div>
+      <p class="section-body">
+        Nestled in the heart of Hastings-on-Hudson, Saint George Bistro is the vision of Chef Chris Vergara — a passionate homage to the classic French bistro experience. From a 120-year-old bar to an all-French wine list, every detail honors tradition.
+      </p>
+      <p class="section-body" style="margin-top:1rem;">
+        We celebrate local produce, sustainable seafood, choice meats, house-made charcuterie, and artisan cheeses — paired with contemporary cocktails and an absinthe fountain.
+      </p>
+      <div class="awards">
+        <div class="award-item">
+          <div class="award-icon">★</div>
+          <div class="award-text">
+            <strong>Best of Westchester 2021</strong>
+            Best Classic French Restaurant
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">★</div>
+          <div class="award-text">
+            <strong>Best of Westchester 2020</strong>
+            Best Classic French Restaurant
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon">★</div>
+          <div class="award-text">
+            <strong>Best of Westchester 2019</strong>
+            Best Classic French Restaurant
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu">
+    <div class="menu-header fade-up">
+      <p class="section-eyebrow">La Carte</p>
+      <h2 class="section-title">Our <em>Menu</em></h2>
+      <div class="gold-line"></div>
+      <p class="section-body" style="margin:0 auto; text-align:center;">
+        Reworked classics crafted with seasonal ingredients and French finesse
+      </p>
+    </div>
+    <div class="menu-categories">
+     <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 40px;">
+    
+    <div class="menu-visual">
+        <img src="images/steak.png" alt="Steak" style="width: 320px; height: 250px; object-fit: cover; border-radius: 12px;">
+    </div>
+
+    <div class="menu-visual">
+        <img src="images/rawbar.png" alt="Raw Bar" style="width: 320px; height: 250px; object-fit: cover; border-radius: 12px;">
+    </div>
+
+    <div class="menu-visual">
+        <img src="images/dish 1.png" alt="Dessert" style="width: 320px; height: 250px; object-fit: cover; border-radius: 12px;">
+    </div>
+
+</div>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="fade-up">
+    <div class="exp-header">
+      <p class="section-eyebrow">What We Offer</p>
+      <h2 class="section-title">The <em>Experience</em></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-item">
+        <div class="exp-icon">⬡</div>
+        <h3 class="exp-title">Raw Bar</h3>
+        <p class="exp-desc">Fresh oysters, jumbo shrimp cocktails, and seasonal crudo — sourced daily from the finest Atlantic waters.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">⬡</div>
+        <h3 class="exp-title">French Wine List</h3>
+        <p class="exp-desc">A wholly French wine program spanning Burgundy, Bordeaux, Champagne, and the Loire Valley.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">⬡</div>
+        <h3 class="exp-title">Absinthe Fountain</h3>
+        <p class="exp-desc">A 120-year-old bar anchored by a traditional absinthe fountain — the golden age of Parisian café culture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section id="reviews" class="fade-up">
+    <div class="reviews-header">
+      <p class="section-eyebrow">Nos Convives</p>
+      <h2 class="section-title">What Guests <em>Say</em></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">The beef bourguignon was executed to heavenly perfection. Best chocolate mousse I've ever had. A true gem.</p>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <div class="reviewer-name">— Westchester Diner</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">The rainbow trout was a standout. Prix fixe menu is exceptional — plentiful, elegant, and service is impeccable.</p>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <div class="reviewer-name">— OpenTable Guest</div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">Onion soup, steak au poivre, crème brûlée with a perfect crust — a true Parisian bistro experience in New York.</p>
+        <div class="review-stars">★ ★ ★ ★ ★</div>
+        <div class="reviewer-name">— Yelp Reviewer</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="fade-up">
+    <div class="contact-left">
+      <p class="section-eyebrow">Visit Us</p>
+      <h2 class="section-title">Hours &<br><em>Location</em></h2>
+      <div class="gold-line"></div>
+      <div class="hours-table">
+        <div class="hours-row"><span class="day">Monday</span><span class="time">11:30 AM – 9:00 PM</span></div>
+        <div class="hours-row"><span class="day">Tuesday</span><span class="time">11:30 AM – 9:00 PM</span></div>
+        <div class="hours-row"><span class="day">Wednesday</span><span class="time">11:30 AM – 9:00 PM</span></div>
+        <div class="hours-row"><span class="day">Thursday</span><span class="time">11:30 AM – 9:00 PM</span></div>
+        <div class="hours-row"><span class="day">Friday</span><span class="time">5:00 PM – 10:00 PM</span></div>
+        <div class="hours-row"><span class="day">Saturday</span><span class="time">11:00 AM – 3:00 PM &amp; 5:00 PM – 10:00 PM</span></div>
+        <div class="hours-row"><span class="day">Sunday</span><span class="time">11:00 AM – 3:00 PM &amp; 5:00 PM – 9:00 PM</span></div>
+      </div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-info">155 Southside Ave<br>Hastings-on-Hudson, NY 10706</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-info"><a href="tel:9144781671">(914) 478-1671</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉</div>
+          <div class="contact-info"><a href="mailto:info@saintgeorgebistro.com">info@saintgeorgebistro.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-right">
+      <p class="section-eyebrow">Reservations</p>
+      <h2 class="section-title">Book Your<br><em>Table</em></h2>
+      <div class="gold-line"></div>
+      <p class="section-body">We welcome you for weekday lunch, weekend brunch, and dinner every evening.</p>
+      <div class="reserve-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-input" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Date</label>
+            <input type="date" class="form-input" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Guests</label>
+            <input type="number" class="form-input" placeholder="2" min="1" max="20" />
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem;">
+          <label class="form-label">Special Requests</label>
+          <input type="text" class="form-input" placeholder="Allergies, occasions..." />
+        </div>
+        <button class="btn-primary btn-full" id="submitBtn">Request Reservation</button>
+        <p class="form-note" id="formMsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-logo">Saint George Bistro</div>
+    <p class="footer-tagline">Oui, Mon Ami — Hastings-on-Hudson, New York</p>
+    <div class="footer-links">
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Reservations</a>
+    </div>
+    <p class="footer-copy">© 2026 Saint George Bistro · 155 Southside Ave, Hastings-on-Hudson, NY · (914) 478-1671</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
